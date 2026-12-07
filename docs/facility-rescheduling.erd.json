@@ -1,0 +1,616 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 0.65,
+    "show": 4591,
+    "database": 2,
+    "databaseName": "FacilityRescheduling",
+    "canvasType": "ERD",
+    "language": 4096,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "5ae73d734f5d40fbaeabc",
+      "a3ce175b44e440f5bdda1",
+      "60e0af04b208421e9f599",
+      "709684d4e4a64411881bb",
+      "e54a8c5a058448a39ed5a",
+      "9ca4336de38e4b1786d1c"
+    ],
+    "relationshipIds": [
+      "6a67e778efc74cd695942",
+      "fcfdd5f86664462f8709c",
+      "8e8b656614b4478098c67",
+      "e54b1f5578fa476e9f2ce",
+      "42a28340d6674cd886dfb"
+    ],
+    "indexIds": [
+      "0d2a5872c5e64dfc8fdb8",
+      "39e31353e4624a3ea76ef"
+    ],
+    "tableGroupIds": [
+      "cf25766b47074e34bcdae"
+    ]
+  },
+  "collections": {
+    "tableEntities": {
+      "5ae73d734f5d40fbaeabc": {
+        "id": "5ae73d734f5d40fbaeabc",
+        "name": "Customer",
+        "comment": "مشتری",
+        "columnIds": [
+          "bde0fd33a27b49749bfe5",
+          "cc9ab7f50b3e4ceb8a176",
+          "bc04b0af3bd44310a0cd1"
+        ],
+        "ui": {
+          "x": 505.7894,
+          "y": -503.2525,
+          "color": "#007d88"
+        }
+      },
+      "60e0af04b208421e9f599": {
+        "id": "60e0af04b208421e9f599",
+        "name": "FacilityReschedulingRequest",
+        "comment": "وضعیت اولیه DRAFT؛ ایندکس یکتای فیلترشده روی facilityId برای isOpen = 1 در Migration اعمال شود.",
+        "columnIds": [
+          "d378559cb56245c595ef8",
+          "fd8ed4b6fe7644e38ff34",
+          "f23ddabb9a274d27ad1f0",
+          "544945078ddb4a878b048",
+          "16f9139289a146d282cab",
+          "413af1fa0b5246dc80ea9",
+          "652a6c3a9d0d467486dc2",
+          "05ea37fc2258402095b2f",
+          "6081907b1ba84637b2909",
+          "5f993bf84d414b439b270",
+          "beee89bfa0b24fe78193a",
+          "aefae6a8761f463f9a8b1"
+        ],
+        "groupId": "cf25766b47074e34bcdae",
+        "ui": {
+          "x": 1302.6171,
+          "y": 140.8786,
+          "color": "#007d88"
+        }
+      },
+      "709684d4e4a64411881bb": {
+        "id": "709684d4e4a64411881bb",
+        "name": "FacilityRescheduling",
+        "comment": "نتیجه قطعی هر درخواست",
+        "columnIds": [
+          "48d8692339a0467ca1240",
+          "a985b136e8b9407d878c1",
+          "70a17f5091824f85ad6a7",
+          "9d388cee0d024d4fb53ca",
+          "9dfd63778c2847b9a46da"
+        ],
+        "groupId": "cf25766b47074e34bcdae",
+        "ui": {
+          "x": 1788.0435,
+          "y": 817.5272,
+          "color": "#007d88"
+        }
+      },
+      "9ca4336de38e4b1786d1c": {
+        "id": "9ca4336de38e4b1786d1c",
+        "name": "RequestStatusHistory",
+        "comment": "ایجاد اولیه و تغییر وضعیت‌ها",
+        "columnIds": [
+          "1098c86f311442e79894b",
+          "a251dd54056241fd92873",
+          "ac697fe571c74bc787bef",
+          "cde84a17673b4655bf7c3",
+          "372aa3418385404fb563d",
+          "9a180cd33a4d49278ba88",
+          "8634c76f55194316ac023"
+        ],
+        "groupId": "cf25766b47074e34bcdae",
+        "ui": {
+          "x": 1140.625,
+          "y": 792.5,
+          "color": "#007d88"
+        }
+      },
+      "a3ce175b44e440f5bdda1": {
+        "id": "a3ce175b44e440f5bdda1",
+        "name": "Facility",
+        "comment": "قرارداد اصلی",
+        "columnIds": [
+          "b8d49e6414b140b5a46b7",
+          "1b9522ecc14541bbbc7df",
+          "d01a2aeafff9428aa2d43",
+          "1f7f123ffa6e45b9b89cb",
+          "2d8612730d804bea8a101",
+          "8a25741f5dfd4ac6ae7a3",
+          "61cd6d44ea1d49b68d474",
+          "308b5a13749147f3ba590"
+        ],
+        "groupId": "cf25766b47074e34bcdae",
+        "ui": {
+          "x": 500,
+          "y": 50,
+          "color": "#007d88"
+        }
+      },
+      "e54a8c5a058448a39ed5a": {
+        "id": "e54a8c5a058448a39ed5a",
+        "name": "UserAuditInfo",
+        "comment": "تصویر هویت اقدام‌کننده",
+        "columnIds": [
+          "cdebeef3dd1a4af59e193",
+          "8a28afc1ce9d44e3bf3a4",
+          "8550719c48e6483493eb0"
+        ],
+        "ui": {
+          "x": -204.426,
+          "y": 827.6783,
+          "color": "#007d88"
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "bc04b0af3bd44310a0cd1": {
+        "id": "bc04b0af3bd44310a0cd1",
+        "tableId": "5ae73d734f5d40fbaeabc",
+        "name": "displayName",
+        "comment": "نام نمایشی مشتری",
+        "dataType": "nvarchar(160)",
+        "options": 8
+      },
+      "bde0fd33a27b49749bfe5": {
+        "id": "bde0fd33a27b49749bfe5",
+        "tableId": "5ae73d734f5d40fbaeabc",
+        "name": "customerId",
+        "comment": "شناسه مشتری",
+        "dataType": "int",
+        "options": 10
+      },
+      "cc9ab7f50b3e4ceb8a176": {
+        "id": "cc9ab7f50b3e4ceb8a176",
+        "tableId": "5ae73d734f5d40fbaeabc",
+        "name": "customerNumber",
+        "comment": "شماره مشتری در بانک",
+        "dataType": "nvarchar(64)",
+        "options": 8
+      },
+      "05ea37fc2258402095b2f": {
+        "id": "05ea37fc2258402095b2f",
+        "tableId": "60e0af04b208421e9f599",
+        "name": "finalTermMonths",
+        "comment": "مدت بازپرداخت مصوب بانک، به ماه",
+        "dataType": "int",
+        "options": 0
+      },
+      "16f9139289a146d282cab": {
+        "id": "16f9139289a146d282cab",
+        "tableId": "60e0af04b208421e9f599",
+        "name": "customerRequestReason",
+        "comment": "دلیل مشتری برای درخواست امهال",
+        "dataType": "nvarchar(1000)",
+        "options": 0
+      },
+      "413af1fa0b5246dc80ea9": {
+        "id": "413af1fa0b5246dc80ea9",
+        "tableId": "60e0af04b208421e9f599",
+        "name": "remainingLoanBalance",
+        "comment": "مانده بدهی تسهیلات هنگام ارسال درخواست، به ریال",
+        "dataType": "decimal(19,0)",
+        "options": 0
+      },
+      "544945078ddb4a878b048": {
+        "id": "544945078ddb4a878b048",
+        "tableId": "60e0af04b208421e9f599",
+        "name": "isOpen",
+        "comment": "نشان می‌دهد درخواست امهال هنوز در جریان است",
+        "dataType": "bit",
+        "options": 8
+      },
+      "5f993bf84d414b439b270": {
+        "id": "5f993bf84d414b439b270",
+        "tableId": "60e0af04b208421e9f599",
+        "name": "createdAt",
+        "comment": "زمان ایجاد پیش‌نویس درخواست",
+        "dataType": "datetime2",
+        "options": 8
+      },
+      "6081907b1ba84637b2909": {
+        "id": "6081907b1ba84637b2909",
+        "tableId": "60e0af04b208421e9f599",
+        "name": "finalRate",
+        "comment": "نرخ سود سالانه مصوب بانک، به درصد؛ برای نهایی‌سازی الزامی است",
+        "dataType": "decimal(5,2)",
+        "options": 0
+      },
+      "652a6c3a9d0d467486dc2": {
+        "id": "652a6c3a9d0d467486dc2",
+        "tableId": "60e0af04b208421e9f599",
+        "name": "suggestedTermMonths",
+        "comment": "مدت بازپرداخت پیشنهادی مشتری، به ماه",
+        "dataType": "int",
+        "options": 0
+      },
+      "aefae6a8761f463f9a8b1": {
+        "id": "aefae6a8761f463f9a8b1",
+        "tableId": "60e0af04b208421e9f599",
+        "name": "version",
+        "comment": "نسخه ردیف برای کنترل تغییرات هم‌زمان",
+        "dataType": "rowversion",
+        "options": 8
+      },
+      "beee89bfa0b24fe78193a": {
+        "id": "beee89bfa0b24fe78193a",
+        "tableId": "60e0af04b208421e9f599",
+        "name": "updatedAt",
+        "comment": "زمان آخرین تغییر درخواست",
+        "dataType": "datetime2",
+        "options": 8
+      },
+      "d378559cb56245c595ef8": {
+        "id": "d378559cb56245c595ef8",
+        "tableId": "60e0af04b208421e9f599",
+        "name": "requestId",
+        "comment": "شناسه درخواست امهال",
+        "dataType": "int",
+        "options": 10
+      },
+      "f23ddabb9a274d27ad1f0": {
+        "id": "f23ddabb9a274d27ad1f0",
+        "tableId": "60e0af04b208421e9f599",
+        "name": "status",
+        "comment": "وضعیت جاری درخواست امهال",
+        "dataType": "varchar(20)",
+        "options": 8
+      },
+      "fd8ed4b6fe7644e38ff34": {
+        "id": "fd8ed4b6fe7644e38ff34",
+        "tableId": "60e0af04b208421e9f599",
+        "name": "facilityId",
+        "comment": "شناسه تسهیلات",
+        "dataType": "int",
+        "options": 8
+      },
+      "48d8692339a0467ca1240": {
+        "id": "48d8692339a0467ca1240",
+        "tableId": "709684d4e4a64411881bb",
+        "name": "reschedulingId",
+        "comment": "شناسه امهال قطعی تسهیلات",
+        "dataType": "int",
+        "options": 10
+      },
+      "70a17f5091824f85ad6a7": {
+        "id": "70a17f5091824f85ad6a7",
+        "tableId": "709684d4e4a64411881bb",
+        "name": "finalTermMonths",
+        "comment": "مدت بازپرداخت مصوب بانک، به ماه",
+        "dataType": "int",
+        "options": 8
+      },
+      "9d388cee0d024d4fb53ca": {
+        "id": "9d388cee0d024d4fb53ca",
+        "tableId": "709684d4e4a64411881bb",
+        "name": "finalRate",
+        "comment": "نرخ سود سالانه مصوب بانک برای بازپرداخت، به درصد",
+        "dataType": "decimal(5,2)",
+        "options": 8
+      },
+      "9dfd63778c2847b9a46da": {
+        "id": "9dfd63778c2847b9a46da",
+        "tableId": "709684d4e4a64411881bb",
+        "name": "repaymentStartsAt",
+        "comment": "تاریخ و زمان شروع بازپرداخت با شرایط جدید",
+        "dataType": "datetime2",
+        "options": 8
+      },
+      "a985b136e8b9407d878c1": {
+        "id": "a985b136e8b9407d878c1",
+        "tableId": "709684d4e4a64411881bb",
+        "name": "requestId",
+        "comment": "شناسه درخواست امهال",
+        "dataType": "int",
+        "options": 8
+      },
+      "1098c86f311442e79894b": {
+        "id": "1098c86f311442e79894b",
+        "tableId": "9ca4336de38e4b1786d1c",
+        "name": "historyId",
+        "comment": "شناسه رکورد تاریخچه وضعیت",
+        "dataType": "int",
+        "options": 10
+      },
+      "372aa3418385404fb563d": {
+        "id": "372aa3418385404fb563d",
+        "tableId": "9ca4336de38e4b1786d1c",
+        "name": "occurredAt",
+        "comment": "زمان ثبت تغییر وضعیت",
+        "dataType": "datetime2",
+        "options": 8
+      },
+      "8634c76f55194316ac023": {
+        "id": "8634c76f55194316ac023",
+        "tableId": "9ca4336de38e4b1786d1c",
+        "name": "rejectionReason",
+        "comment": "دلیل رد درخواست توسط کارشناس",
+        "dataType": "nvarchar(1000)",
+        "options": 0
+      },
+      "9a180cd33a4d49278ba88": {
+        "id": "9a180cd33a4d49278ba88",
+        "tableId": "9ca4336de38e4b1786d1c",
+        "name": "userAuditInfoId",
+        "comment": "شناسه اطلاعات هویتی کاربر اقدام‌کننده",
+        "dataType": "int",
+        "options": 8
+      },
+      "a251dd54056241fd92873": {
+        "id": "a251dd54056241fd92873",
+        "tableId": "9ca4336de38e4b1786d1c",
+        "name": "requestId",
+        "comment": "شناسه درخواست امهال",
+        "dataType": "int",
+        "options": 8
+      },
+      "ac697fe571c74bc787bef": {
+        "id": "ac697fe571c74bc787bef",
+        "tableId": "9ca4336de38e4b1786d1c",
+        "name": "previousStatus",
+        "comment": "وضعیت درخواست پیش از تغییر",
+        "dataType": "varchar(20)",
+        "options": 0
+      },
+      "cde84a17673b4655bf7c3": {
+        "id": "cde84a17673b4655bf7c3",
+        "tableId": "9ca4336de38e4b1786d1c",
+        "name": "newStatus",
+        "comment": "وضعیت جدید درخواست در این انتقال",
+        "dataType": "varchar(20)",
+        "options": 8
+      },
+      "1b9522ecc14541bbbc7df": {
+        "id": "1b9522ecc14541bbbc7df",
+        "tableId": "a3ce175b44e440f5bdda1",
+        "name": "customerId",
+        "comment": "شناسه مشتری",
+        "dataType": "int",
+        "options": 8
+      },
+      "1f7f123ffa6e45b9b89cb": {
+        "id": "1f7f123ffa6e45b9b89cb",
+        "tableId": "a3ce175b44e440f5bdda1",
+        "name": "outstandingBalance",
+        "comment": "مانده جاری بدهی تسهیلات، به ریال",
+        "dataType": "decimal(19,0)",
+        "options": 8
+      },
+      "2d8612730d804bea8a101": {
+        "id": "2d8612730d804bea8a101",
+        "tableId": "a3ce175b44e440f5bdda1",
+        "name": "principalAmount",
+        "comment": "اصل مبلغ تسهیلات هنگام اعطا، به ریال",
+        "dataType": "decimal(19,0)",
+        "options": 8
+      },
+      "308b5a13749147f3ba590": {
+        "id": "308b5a13749147f3ba590",
+        "tableId": "a3ce175b44e440f5bdda1",
+        "name": "rate",
+        "comment": "نرخ سود سالانه تسهیلات، به درصد",
+        "dataType": "decimal(5,2)",
+        "options": 8
+      },
+      "61cd6d44ea1d49b68d474": {
+        "id": "61cd6d44ea1d49b68d474",
+        "tableId": "a3ce175b44e440f5bdda1",
+        "name": "remainingInstallments",
+        "comment": "تعداد اقساط باقی‌مانده در برنامه بازپرداخت جاری",
+        "dataType": "int",
+        "options": 8
+      },
+      "8a25741f5dfd4ac6ae7a3": {
+        "id": "8a25741f5dfd4ac6ae7a3",
+        "tableId": "a3ce175b44e440f5bdda1",
+        "name": "totalInstallments",
+        "comment": "تعداد کل اقساط در برنامه بازپرداخت جاری",
+        "dataType": "int",
+        "options": 8
+      },
+      "b8d49e6414b140b5a46b7": {
+        "id": "b8d49e6414b140b5a46b7",
+        "tableId": "a3ce175b44e440f5bdda1",
+        "name": "facilityId",
+        "comment": "شناسه تسهیلات",
+        "dataType": "int",
+        "options": 10
+      },
+      "d01a2aeafff9428aa2d43": {
+        "id": "d01a2aeafff9428aa2d43",
+        "tableId": "a3ce175b44e440f5bdda1",
+        "name": "contractStatus",
+        "comment": "وضعیت قرارداد تسهیلات (فعال یا تسویه‌شده)",
+        "dataType": "varchar(20)",
+        "options": 8
+      },
+      "8550719c48e6483493eb0": {
+        "id": "8550719c48e6483493eb0",
+        "tableId": "e54a8c5a058448a39ed5a",
+        "name": "displayNameAtAction",
+        "comment": "نام نمایشی کاربر هنگام انجام اقدام",
+        "dataType": "nvarchar(160)",
+        "options": 8
+      },
+      "8a28afc1ce9d44e3bf3a4": {
+        "id": "8a28afc1ce9d44e3bf3a4",
+        "tableId": "e54a8c5a058448a39ed5a",
+        "name": "roleAtAction",
+        "comment": "نقش کاربر هنگام انجام اقدام",
+        "dataType": "nvarchar(64)",
+        "options": 8
+      },
+      "cdebeef3dd1a4af59e193": {
+        "id": "cdebeef3dd1a4af59e193",
+        "tableId": "e54a8c5a058448a39ed5a",
+        "name": "userAuditInfoId",
+        "comment": "شناسه اطلاعات هویتی کاربر اقدام‌کننده",
+        "dataType": "int",
+        "options": 10
+      }
+    },
+    "relationshipEntities": {
+      "42a28340d6674cd886dfb": {
+        "id": "42a28340d6674cd886dfb",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "e54a8c5a058448a39ed5a",
+          "columnIds": [
+            "cdebeef3dd1a4af59e193"
+          ]
+        },
+        "end": {
+          "tableId": "9ca4336de38e4b1786d1c",
+          "columnIds": [
+            "9a180cd33a4d49278ba88"
+          ]
+        }
+      },
+      "6a67e778efc74cd695942": {
+        "id": "6a67e778efc74cd695942",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "5ae73d734f5d40fbaeabc",
+          "columnIds": [
+            "bde0fd33a27b49749bfe5"
+          ]
+        },
+        "end": {
+          "tableId": "a3ce175b44e440f5bdda1",
+          "columnIds": [
+            "1b9522ecc14541bbbc7df"
+          ]
+        }
+      },
+      "8e8b656614b4478098c67": {
+        "id": "8e8b656614b4478098c67",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "60e0af04b208421e9f599",
+          "columnIds": [
+            "d378559cb56245c595ef8"
+          ]
+        },
+        "end": {
+          "tableId": "709684d4e4a64411881bb",
+          "columnIds": [
+            "a985b136e8b9407d878c1"
+          ]
+        }
+      },
+      "e54b1f5578fa476e9f2ce": {
+        "id": "e54b1f5578fa476e9f2ce",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "60e0af04b208421e9f599",
+          "columnIds": [
+            "d378559cb56245c595ef8"
+          ]
+        },
+        "end": {
+          "tableId": "9ca4336de38e4b1786d1c",
+          "columnIds": [
+            "a251dd54056241fd92873"
+          ]
+        }
+      },
+      "fcfdd5f86664462f8709c": {
+        "id": "fcfdd5f86664462f8709c",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "a3ce175b44e440f5bdda1",
+          "columnIds": [
+            "b8d49e6414b140b5a46b7"
+          ]
+        },
+        "end": {
+          "tableId": "60e0af04b208421e9f599",
+          "columnIds": [
+            "fd8ed4b6fe7644e38ff34"
+          ]
+        }
+      }
+    },
+    "indexEntities": {
+      "0d2a5872c5e64dfc8fdb8": {
+        "id": "0d2a5872c5e64dfc8fdb8",
+        "name": "UQ_Customer_CustomerNumber",
+        "tableId": "5ae73d734f5d40fbaeabc",
+        "indexColumnIds": [
+          "9b5e939a8f2e4d14b0c7f"
+        ],
+        "unique": true
+      },
+      "39e31353e4624a3ea76ef": {
+        "id": "39e31353e4624a3ea76ef",
+        "name": "UQ_FacilityRescheduling_RequestId",
+        "tableId": "709684d4e4a64411881bb",
+        "indexColumnIds": [
+          "f1d41118a56f48b2804d1"
+        ],
+        "unique": true
+      }
+    },
+    "indexColumnEntities": {
+      "9b5e939a8f2e4d14b0c7f": {
+        "id": "9b5e939a8f2e4d14b0c7f",
+        "indexId": "0d2a5872c5e64dfc8fdb8",
+        "columnId": "cc9ab7f50b3e4ceb8a176",
+        "orderType": 1
+      },
+      "f1d41118a56f48b2804d1": {
+        "id": "f1d41118a56f48b2804d1",
+        "indexId": "39e31353e4624a3ea76ef",
+        "columnId": "a985b136e8b9407d878c1",
+        "orderType": 1
+      }
+    },
+    "tableGroupEntities": {
+      "cf25766b47074e34bcdae": {
+        "id": "cf25766b47074e34bcdae",
+        "name": "facility-managment",
+        "color": "#007d88",
+        "ui": {
+          "x": 470,
+          "y": 5,
+          "width": 1820,
+          "height": 1080
+        }
+      }
+    }
+  }
+}
